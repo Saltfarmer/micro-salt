@@ -4,6 +4,21 @@ theme: minima
 url: "https://saltfarmer.github.io"
 baseurl: "/micro-salt"
 timezone: Asia/Jakarta
+lang: en
+
+# Used by the feed and the structured data in _layouts/default.html
+author:
+  name: "Gama Candra Tri Kartika"
+twitter_handle: "Candra_gctk"
+
+# Google Analytics 4 measurement ID (G-XXXXXXXXXX). Leave empty to turn tracking off.
+# Only loads on the published site, never on localhost.
+google_analytics: ""
+
+# Keep notes about the repo out of the published site
+exclude:
+  - README.txt
+  - CHANGES*.txt
 
 plugins:
   - jekyll-feed
