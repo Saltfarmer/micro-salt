@@ -13,7 +13,7 @@ twitter_handle: "Candra_gctk"
 
 # Google Analytics 4 measurement ID (G-XXXXXXXXXX). Leave empty to turn tracking off.
 # Only loads on the published site, never on localhost.
-google_analytics: ""
+google_analytics: "G-QWF916JEPV"
 
 # Keep notes about the repo out of the published site
 exclude:

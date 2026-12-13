@@ -1,0 +1,27 @@
+From a79cd5bd104bf5653101fc67222fb165f2319dc8 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 13 Dec 2026 15:24:07 +0000
+Subject: [PATCH] Set Micro Salt GA4 measurement ID
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01KxuAaa27ER3VpwpUDjRnFz
+---
+ _config.yml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/_config.yml b/_config.yml
+index 5edd9dc..58312c5 100644
+--- a/_config.yml
++++ b/_config.yml
+@@ -13,7 +13,7 @@ twitter_handle: "Candra_gctk"
+ 
+ # Google Analytics 4 measurement ID (G-XXXXXXXXXX). Leave empty to turn tracking off.
+ # Only loads on the published site, never on localhost.
+-google_analytics: ""
++google_analytics: "G-QWF916JEPV"
+ 
+ # Keep notes about the repo out of the published site
+ exclude:
+-- 
+2.43.0
+
